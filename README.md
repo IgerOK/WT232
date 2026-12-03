@@ -1,4 +1,4 @@
-# WT232 Terminal v0.6.5
+# WT232 Terminal v0.6.6
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform](https://img.shields.io/badge/platform-Windows-blue.svg)](https://www.microsoft.com/windows)
@@ -471,6 +471,6 @@ SOFTWARE.
 
 -------------------------------------------------------------------------------
 
-**WT232 Terminal v0.6.5** — Простой, мощный и удобный инструмент для работы с COM-портами в WINDOWS 7+.
+**WT232 Terminal v0.6.6** — Простой, мощный и удобный инструмент для работы с COM-портами в WINDOWS 7+.
 
 
